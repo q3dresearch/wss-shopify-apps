@@ -1,12 +1,12 @@
 # Data shape
 
-*Generated 2026-12-03T05:34:24Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
+*Generated 2026-12-09T19:25:30Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
 
 **You should not need to download anything to read this.**
 
-- **1,066,908 observations** across 4 partition(s), in **1 series**
-  - `shopify.appstore.listings` — 1,066,908 rows, **58124 entities**
-- Raw: 42 file(s), 5,072,986 bytes on disk, 11 capture date(s), 2026-09-24 → 2026-12-03
+- **1,159,838 observations** across 4 partition(s), in **1 series**
+  - `shopify.appstore.listings` — 1,159,838 rows, **59279 entities**
+- Raw: 46 file(s), 5,544,699 bytes on disk, 12 capture date(s), 2026-09-24 → 2026-12-09
 
 ## Sources
 
@@ -26,8 +26,8 @@ series_id, entity_id, observed_at, captured_at, metric, value, unit, source_id, 
 
 | metric | series | rows | entities | type | unit | distinct | range / samples |
 | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| `kind` | shopify.appstore.listings | 533,454 | 58124 | text |  | 4 | `app`, `category`, `category_feature` |
-| `listed` | shopify.appstore.listings | 533,454 | 58124 | bool | count | 1 | `1` |
+| `kind` | shopify.appstore.listings | 579,919 | 59279 | text |  | 4 | `app`, `category`, `category_feature` |
+| `listed` | shopify.appstore.listings | 579,919 | 59279 | bool | count | 1 | `1` |
 
 ## Partitions
 
