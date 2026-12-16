@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:25:30Z",
+  "generated_at": "2026-12-16T16:18:37Z",
   "note": "Inferred from the derived rows by `wss schema`, not hand-written. Regenerate after any derive.",
   "sources": {
     "shopify.appstore.listings": {
@@ -15,7 +15,7 @@
     }
   },
   "observations": {
-    "rows": 1159838,
+    "rows": 1256606,
     "columns": [
       "series_id",
       "entity_id",
@@ -36,8 +36,8 @@
     ],
     "series": {
       "shopify.appstore.listings": {
-        "rows": 1159838,
-        "entities": 59279,
+        "rows": 1256606,
+        "entities": 60840,
         "entity_id_samples": [
           "app:011bq-product-swatcher",
           "app:0rto-cod-form-upsells-otp",
@@ -55,13 +55,13 @@
   },
   "metrics": {
     "kind": {
-      "rows": 579919,
+      "rows": 628303,
       "unit": "",
       "type": "text",
       "series": [
         "shopify.appstore.listings"
       ],
-      "entities": 59279,
+      "entities": 60840,
       "distinct_values": 4,
       "empty": 0,
       "samples": [
@@ -71,13 +71,13 @@
       ]
     },
     "listed": {
-      "rows": 579919,
+      "rows": 628303,
       "unit": "count",
       "type": "bool",
       "series": [
         "shopify.appstore.listings"
       ],
-      "entities": 59279,
+      "entities": 60840,
       "distinct_values": 1,
       "empty": 0,
       "samples": [
@@ -86,10 +86,10 @@
     }
   },
   "raw": {
-    "files": 46,
-    "bytes_on_disk": 5544699,
-    "capture_dates": 12,
+    "files": 50,
+    "bytes_on_disk": 6038886,
+    "capture_dates": 13,
     "first_capture": "2026-09-24T16:43:53Z",
-    "last_capture": "2026-12-09T19:25:06Z"
+    "last_capture": "2026-12-16T16:18:18Z"
   }
 }
